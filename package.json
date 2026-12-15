@@ -1,0 +1,19 @@
+{
+  "name": "fixpoint-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Минимальная версия Telegram-бота сервисного центра FixPoint",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.0",
+    "openai": "^7.62.0",
+    "telegraf": "^4.16.3"
+  }
+}

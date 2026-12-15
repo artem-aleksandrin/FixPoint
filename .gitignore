@@ -1,0 +1,13 @@
+node_modules/
+
+# Local secrets and environment-specific settings
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and generated test/build artifacts
+npm-debug.log*
+*.log
+coverage/
+tmp/
