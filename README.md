@@ -111,9 +111,7 @@ flowchart TD
 
 В папке `case/` сейчас лежат демонстрационные макеты диалога и уведомления. Это **не скриншоты реально запущенного бота**; тексты и видимые данные в них могут быть учебными. Перед публикацией материалов проверьте их на личные данные и не представляйте макеты как подтверждение работающего сервиса.
 
-<img src="case/consultation-fixpoint.png" width="300" alt="Консультация с AI-ассистентом FixPoint">
-<img src="case/fixpoint_case_panel_1.png" width="300" alt="Интерфейс FixPoint">
-<img src="case/fixpoint_case_panel_2.png" width="300" alt="Уведомление FixPoint">
+<img src="case/consultation-fixpoint.png" width="300" alt="Консультация с AI-ассистентом FixPoint"> <img src="case/fixpoint_case_panel_1.png" width="300" alt="Интерфейс FixPoint"> <img src="case/fixpoint_case_panel_2.png" width="300" alt="Уведомление FixPoint">
 
 ## Тесты
 
